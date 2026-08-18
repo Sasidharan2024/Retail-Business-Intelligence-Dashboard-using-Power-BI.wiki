@@ -1,0 +1,178 @@
+= Retail Business Intelligence Dashboard using Power BI
+
+== Overview
+
+Developed a comprehensive Retail Business Intelligence Dashboard using Power BI to analyze sales performance, profitability, customer behavior, regional trends, and shipping operations. The solution transforms raw retail transaction data into actionable business insights through interactive visualizations, advanced DAX calculations, KPI monitoring, and dimensional data modeling.
+
+The dashboard analyzes approximately 9,900+ retail records, 5,000+ orders, and 38,000+ units sold, enabling stakeholders to make data-driven decisions across sales, operations, and customer management.
+
+=== Tools & Technologies
+
+* Power BI Desktop
+* Power Query
+* DAX (Data Analysis Expressions)
+* Data Modeling (Star Schema)
+* Data Visualization
+* Business Intelligence
+* Retail Analytics
+* KPI Reporting
+* Data Modeling
+
+Designed and implemented a Star Schema Data Model to improve report performance, scalability, and analytical capabilities.
+
+=== Fact Table
+* Sales
+* Profit
+* Quantity
+* Discount
+* Order ID
+* Customer ID
+* Product ID
+* Dimension Tables
+* Product Dimension
+* Customer Dimension
+* Region Dimension
+* Shipment Dimension
+* Modeling Techniques
+* One-to-Many Relationships
+* Fact & Dimension Separation
+* Measures Table Organization
+* Optimized Data Model Design
+* Cross-Filtering Management
+* DAX Measures & Calculations
+
+=== Created multiple business-driven DAX measures to support KPI reporting and advanced analytics:
+
+* Total Sales
+* Total Profit
+* Total Loss
+* Net Sales
+* Net Profit
+* Profit Margin %
+* Total Orders
+* Total Quantity Sold
+* Average Discount
+* Average Sales per Order
+* Average Shipping Days
+* Month-over-Month Sales Growth
+* Year-to-Date (YTD) Sales
+* Sales Growth %
+* Target Achievement %
+* Regional Profit Contribution
+
+== Dashboard Pages
+
+(1) Executive Overview Dashboard
+Provides a high-level summary of overall business performance.
+
+* KPIs
+* Total Sales
+* Total Profit
+* Total Loss
+* Profit Margin
+* Total Orders
+* Total Quantity
+* Visualizations
+* Regional Profit Distribution
+* Monthly Revenue Trend
+* State-Level Sales Analysis
+* Category Sales Summary
+* Sales vs Target Performance
+
+(2) Sales Analysis Dashboard
+Analyzes sales performance across products, categories, and time periods.
+
+* Features
+* Sales by Category
+* Sales by Sub-Category
+* Product Revenue Analysis
+* Top 10 Products by Sales
+* Annual Sales Trends
+* Quarterly Sales Distribution
+* Year-to-Date Sales Comparison
+
+(3) Profit Analysis Dashboard
+
+Evaluates profitability performance across products, categories, and regions.
+
+* Features
+* Category Profitability Analysis
+* Sub-Category Profit Margin Analysis
+* Profit vs Discount Analysis
+* Geographic Profit Performance
+* Product-Level Financial Analysis
+* Loss-Making Product Identification
+
+(4) Customer Analysis Dashboard
+
+Provides insights into customer purchasing behavior and revenue contribution.
+
+Features:
+
+* Customer Segmentation Analysis
+* Top Revenue-Generating Customers
+* Regional Customer Distribution
+* Orders by Region
+* Segment Performance Comparison
+* Customer Revenue Contribution
+
+(5) Shipping & Logistics Dashboard
+
+Monitors order fulfillment and shipping efficiency.
+
+Features:
+
+* Orders by Ship Mode
+* Shipping Profitability Analysis
+* Regional Order Volume
+* Shipment Distribution Analysis
+* Average Shipping Days
+* Delivery Performance Metrics
+
+=== Key Business Insights
+
+* Technology category generated the highest sales revenue.
+* Technology category contributed the highest profit.
+* Higher discount levels negatively impacted profit margins.
+* West region generated the highest overall revenue.
+* Consumer segment contributed the largest share of sales.
+* Standard Class was the most frequently used shipping mode.
+* Product profitability varied significantly across sub-categories.
+* Shipping performance remained consistent across regions.
+
+Skills Demonstrated:
+
+* Power BI
+* Interactive Dashboard Development
+* KPI Reporting & Monitoring
+* Drill-Through Navigation
+* Dashboard Optimization
+* Data Modeling
+* Star Schema Design
+* Fact & Dimension Modeling
+* Relationship Management
+* Data Architecture
+* DAX
+* Time Intelligence Functions
+* Custom KPI Measures
+* Growth Calculations
+* Margin Analysis
+* Aggregation Functions
+* Business Metric Development
+* Power Query
+* Data Cleaning
+* Data Transformation
+* Data Profiling
+* Data Preparation
+* Business Intelligence
+* Sales Analytics
+* Profitability Analysis
+* Customer Segmentation
+* Regional Performance Analysis
+* Logistics Analytics
+* Executive Reporting
+* Data Storytelling.
+
+== Author
+Sasidharan U
+Power BI Developer | Data Analyst | Business Intelligence Enthusiast
